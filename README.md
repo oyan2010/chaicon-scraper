@@ -57,3 +57,7 @@ An enterprise-ready lead generation and data scraping desktop tool built with **
 - **Database**: SQLite3
 - **PDF Generation**: FPDF2
 - **Language**: Python 3.9+
+
+## Responsible use
+
+Research/scraping utility for public or authorised data only. Respect robots/terms, rate limits and privacy; do not bypass access controls.
